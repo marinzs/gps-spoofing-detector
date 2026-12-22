@@ -15,7 +15,7 @@ zamanlar = []
 enlemler = []
 boylamlar = []
 
-with open("ucus_temiz.csv", encoding="utf-8") as dosya:
+with open("flight_clean.csv", encoding="utf-8") as dosya:
     okuyucu = csv.DictReader(dosya)
     for satir in okuyucu:
         irtifa = float(satir["irtifa_m"])
