@@ -1,18 +1,18 @@
-# İHA Uçuş Kayıtlarında Sahte GPS Tespiti (demo)
+# GPS Spoofing Detector for UAV Flight Logs (demo)
 
-Uçuş kaydını okuyup fiziksel olarak imkânsız hareketleri bulan bir Python aracı.
+A Python tool that reads a flight log and flags physically impossible movements.
 
-## Kurallar
-- İmkânsız hız: 50 m/s üstü
-- Ani irtifa değişimi: 20 m/s üstü
-- Kesilen veri: 3 saniyeden uzun boşluk
+## Rules
+- Impossible speed: above 50 m/s
+- Sudden altitude change: above 20 m/s
+- Data gap: longer than 3 seconds
 
-## Çalıştırma
-python oku.py
+## Usage
+python detector.py
 
-Okunacak dosyanın adı oku.py içindeki open(...) satırından değiştirilir.
+To check another log, change the file name in the open(...) line.
 
-## Notlar
-- Veriler simülasyondur, gerçek bir İHA'dan alınmamıştır.
-- Konum yavaş yavaş kaydırılırsa bu kurallar saldırıyı kaçırabilir.
-- Proje geliştirme aşamasındadır.
+## Notes
+- The flight data is simulated, not recorded from a real UAV.
+- Slow, gradual spoofing may not be detected by these rules.
+- Work in progress. Code and output are currently in Turkish.
